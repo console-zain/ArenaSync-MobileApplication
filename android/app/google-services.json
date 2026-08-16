@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "869884726577",
+    "project_id": "arenasync-9c622",
+    "storage_bucket": "arenasync-9c622.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869884726577:android:7fd28620df09f276f23410",
+        "android_client_info": {
+          "package_name": "com.example.indoor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdkxohG61nNw4GQfk4RqNXT5sC6F5USPo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
